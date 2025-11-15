@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تحميل تطبيق "كم باقي ليه؟"</title>
+    <style>
+        /* --- الإعدادات العامة --- */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+            text-align: right; /* لضمان محاذاة النص لليمين */
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        /* --- العناوين --- */
+        h1 {
+            text-align: center;
+            color: #007bff; /* لون أزرق جذاب */
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            color: #1a2533;
+            border-bottom: 3px solid #007bff;
+            padding-bottom: 10px;
+            margin-top: 40px;
+        }
+
+        h3 {
+            font-size: 1.3rem;
+            color: #333;
+        }
+
+        /* --- المحتوى --- */
+        p {
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+        }
+
+        ul, ol {
+            padding-right: 20px; /* لضبط مسافة البادئة في وضع RTL */
+        }
+
+        li {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+
+        /* --- قسم التنبيه الخاص --- */
+        .notice-section {
+            background-color: #fffbe6; /* خلفية صفراء فاتحة للتنبيه */
+            border: 1px solid #ffe58f;
+            border-radius: 8px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        .notice-section blockquote {
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #594a00;
+            margin: 0;
+            padding: 0;
+            border: none;
+        }
+
+        /* --- قسم الأمان (أيقونات الصح) --- */
+        .security-list li {
+            list-style-type: none; /* إخفاء النقطة الافتراضية */
+            position: relative;
+            padding-right: 35px;
+        }
+
+        .security-list li::before {
+            content: '✅'; /* أيقونة الصح */
+            position: absolute;
+            right: 0;
+            top: 0;
+            color: green;
+        }
+
+        /* --- زر التحميل (الأهم) --- */
+        .download-button {
+            display: block;
+            width: 90%;
+            margin: 30px auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #28a745, #218838); /* تدرج أخضر */
+            color: #ffffff;
+            text-align: center;
+            text-decoration: none;
+            font-size: 1.7rem;
+            font-weight: bold;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(40, 167, 69, 0.4);
+            transition: transform 0.2s ease-out, box-shadow 0.2s ease-out;
+        }
+
+        .download-button:hover, .download-button:focus {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(40, 167, 69, 0.5);
+            color: #fff; /* تأكيد بقاء اللون أبيض عند المرور */
+        }
+
+        /* --- قسم التعليمات --- */
+        .install-steps {
+            background-color: #f9f9f9;
+            border: 1px solid #eee;
+            border-radius: 8px;
+            padding: 20px;
+        }
+        
+        .install-steps strong {
+            color: #d9534f; /* لون مميز للتحذير */
+        }
+
+        /* --- الفوتر (التذييل) --- */
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #777;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* --- التجاوب مع الجوال --- */
+        @media (max-width: 600px) {
+            .container {
+                width: 95%;
+                margin: 10px auto;
+                padding: 15px;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            .download-button {
+                width: 100%;
+                font-size: 1.4rem;
+                padding: 15px;
+            }
+        }
+        /* --- التجاوب مع الجوال --- */
+        @media (max-width: 600px) {
+            .container {
+                width: 95%;
+                margin: 10px auto;
+                padding: 15px;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            .download-button {
+                width: 100%;
+                font-size: 1.4rem;
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <header>
+            <h1>⏳ تطبيق "كم باقي ليه؟"</h1>
+            <p>رفيقك المثالي لتتبع أهدافك وإنجازاتك بكل سهولة.</p>
+        </header>
+
+        <main>
+            <section id="features">
+                <ul>
+                    <li><strong>تتبع دقيق:</strong> اعرف بالضبط كم بقي من يوم وساعة ودقيقة لحدثك القادم.</li>
+                    <li><strong>تصميم أنيق:</strong> واجهة بسيطة وجميلة تجعل التتبع ممتعًا.</li>
+                    <li><strong>تحفيز مستمر:</strong> شاهد تقدمك نحو أهدافك وشجع نفسك على الإنجاز.</li>
+                </ul>
+            </section>
+
+            <section id="notice" class="notice-section">
+                <h2>⚠️ هام: لماذا لا تجد التطبيق على متجر جوجل بلاي؟</h2>
+                <blockquote>
+                    للأسف، واجهنا مؤخرًا مشكلة خارجة عن إرادتنا تتعلق بحساب مطور جوجل الخاص بنا. أدت هذه المشكلة إلى تعليق الحساب وحذف التطبيق من المتجر.
+                    <br><br>
+                    <strong>نؤكد لك بكل ثقة:</strong> هذه المشكلة كانت إجرائية و<strong>لم تكن أبدًا مرتبطة بأمان أو جودة التطبيق نفسه.</strong>
+                </blockquote>
+            </section>
+
+            <section id="security">
+                <h2>✅ الأمان والثقة هما أولويتنا</h2>
+                <ul class="security-list">
+                    <li>نضمن لك أن تطبيق "كم باقي ليه؟" <strong>آمن تمامًا</strong> على جهازك وخصوصيتك.</li>
+                    <li>التطبيق مصمم ليقوم بوظيفته الأساسية بأقل الأذونات الممكنة.</li>
+                    <li>بياناتك ملك لك ونحن لا نجمع أو نشارك أي بيانات شخصية.</li>
+                </ul>
+            </section>
+
+            <section id="download">
+                <h2>🚀 الأمل لا يزال موجودًا!</h2>
+                <p>نحن نعمل بجد على حل مشكلة حساب المطور لإعادة التطبيق إلى متجر Google Play في أسرع وقت ممكن.</p>
+                <p>في هذه الأثناء، يمكنك تحميل التطبيق مباشرةً وبشكل آمن من الرابط التالي:</p>
+                
+                <a href="[ضع رابط ملف الـ APK هنا]" class="download-button" download>
+                    اضغط هنا لتحميل التطبيق (ملف APK) مباشرةً
+                </a>
+                </section>
+
+            <section id="install-guide">
+                <h3>طريقة التحميل والتثبيت:</h3>
+                <ol class="install-steps">
+                    <li>اضغط على زر <strong>"تحميل التطبيق"</strong> أعلاه.</li>
+                    <li>قد يظهر لك تحذير بأن الملف "قد يكون ضارًا". هذا تحذير قياسي من أندرويد. اضغط على <strong>"تنزيل على أي حال"</strong>.</li>
+                    <li>بعد انتهاء التنزيل، افتح الملف.</li>
+                    <li>قد يُطلب منك السماح بـ "التثبيت من مصادر غير معروفة". وافق على هذا الإذن لتثبيت التطبيق.</li>
+                    <li>استمتع بتتبع أهدافك مع "كم باقي ليه؟"!</li>
+                </ol>
+            </section>
+        </main>
+
+        <footer>
+            <p>هل لديك أسئلة أو تريد متابعة المستجدات؟</p>
+            <p>
+                تواصل معنا: <a href="mailto:[بريدك الإلكتروني للدعم هنا]">[بريدك الإلكتروني للدعم هنا]</a>
+                |
+                تابعنا: <a href="[رابط حسابك على تويتر/فيسبوك]">[حسابك على وسائل التواصل]</a>
+            </p>
+            <p>&copy; 2025 - جميع الحقوق محفوظة لتطبيق "كم باقي ليه؟"</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
